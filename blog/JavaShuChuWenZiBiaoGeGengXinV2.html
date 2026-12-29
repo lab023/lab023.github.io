@@ -343,14 +343,16 @@ function showDonation(){
 <script id="dsq-count-scr" src="//lab023.disqus.com/count.js" async></script>
 
 <script>
-  var midWidth                                                 = document.getElementsByTagName("body")[0].offsetWidth;
-  var windowWidth                                              = document.getElementsByTagName("html")[0].offsetWidth;
-  var windowHeight                                             = window.innerHeight;
-  var sideWidth                                                = Math.floor((windowWidth - midWidth) / 2) - 20;
-  var sideHeight                                               = windowHeight - 20;
-  document.getElementsByClassName("side_div")[0].style.width   = sideWidth + 'px';
-  document.getElementsByClassName("side_div")[0].style.height  = sideHeight + 'px';
-  document.getElementsByClassName("side_div")[0].style.display = 'block';
+  var sideDiv = document.getElementsByClassName("side_div")[0];
+  if (sideDiv) {
+    var midWidth    = document.getElementsByTagName("body")[0].offsetWidth;
+    var windowWidth = document.getElementsByTagName("html")[0].offsetWidth;
+    var sideWidth   = Math.floor((windowWidth - midWidth) / 2) - 20;
+    var sideHeight  = window.innerHeight - 20;
+    sideDiv.style.width   = sideWidth + 'px';
+    sideDiv.style.height  = sideHeight + 'px';
+    sideDiv.style.display = 'block';
+  }
 </script>
 
 
